@@ -1,0 +1,700 @@
+/* =========================
+   Google Font
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+/* =========================
+   Background
+========================= */
+
+body{
+
+    background:linear-gradient(-45deg,
+    #0f2027,
+    #203a43,
+    #2c5364,
+    #1d2671);
+
+    background-size:400% 400%;
+
+    animation:bgAnimation 15s infinite;
+
+    color:white;
+
+}
+
+@keyframes bgAnimation{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/* =========================
+ Loader
+========================= */
+
+#loader{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100vh;
+
+background:#111;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+z-index:9999;
+
+}
+
+.spinner{
+
+width:70px;
+
+height:70px;
+
+border:7px solid #444;
+
+border-top:7px solid cyan;
+
+border-radius:50%;
+
+animation:spin 1s linear infinite;
+
+margin-bottom:20px;
+
+}
+
+@keyframes spin{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+/* =========================
+ Navbar
+========================= */
+
+header{
+
+position:fixed;
+
+width:100%;
+
+top:0;
+
+left:0;
+
+z-index:1000;
+
+backdrop-filter:blur(20px);
+
+background:rgba(255,255,255,.08);
+
+}
+
+nav{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:18px 10%;
+
+}
+
+.logo{
+
+font-size:30px;
+
+font-weight:bold;
+
+color:cyan;
+
+}
+
+nav ul{
+
+display:flex;
+
+list-style:none;
+
+}
+
+nav ul li{
+
+margin-left:30px;
+
+}
+
+nav ul li a{
+
+text-decoration:none;
+
+color:white;
+
+transition:.4s;
+
+font-weight:500;
+
+}
+
+nav ul li a:hover{
+
+color:cyan;
+
+}
+
+/* =========================
+ Hero
+========================= */
+
+.hero{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:120px 10%;
+
+}
+
+.hero-content{
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+gap:60px;
+
+flex-wrap:wrap;
+
+}
+
+.text{
+
+max-width:600px;
+
+}
+
+.text h3{
+
+font-size:25px;
+
+}
+
+.text h1{
+
+font-size:70px;
+
+color:cyan;
+
+margin:10px 0;
+
+}
+
+.text h2{
+
+margin-bottom:20px;
+
+font-weight:400;
+
+}
+
+.text p{
+
+line-height:1.8;
+
+margin-bottom:30px;
+
+}
+
+/* =========================
+ Button
+========================= */
+
+.btn{
+
+padding:15px 40px;
+
+background:cyan;
+
+color:#000;
+
+text-decoration:none;
+
+font-weight:bold;
+
+border-radius:50px;
+
+transition:.4s;
+
+display:inline-block;
+
+}
+
+.btn:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 0 20px cyan;
+
+}
+
+/* =========================
+ Profile Image
+========================= */
+
+.image img{
+
+width:320px;
+
+height:320px;
+
+border-radius:50%;
+
+border:6px solid cyan;
+
+object-fit:cover;
+
+animation:float 4s ease-in-out infinite;
+
+box-shadow:0 0 40px cyan;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* =========================
+ Sections
+========================= */
+
+section{
+
+padding:100px 10%;
+
+}
+
+.title{
+
+text-align:center;
+
+font-size:42px;
+
+margin-bottom:50px;
+
+color:cyan;
+
+}
+
+/* =========================
+ Glass Card
+========================= */
+
+.card{
+
+background:rgba(255,255,255,.08);
+
+padding:40px;
+
+border-radius:20px;
+
+backdrop-filter:blur(15px);
+
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+
+line-height:1.8;
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+/* =========================
+ Table
+========================= */
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+background:rgba(255,255,255,.07);
+
+backdrop-filter:blur(10px);
+
+overflow:hidden;
+
+border-radius:20px;
+
+}
+
+th{
+
+background:cyan;
+
+color:#000;
+
+}
+
+th,td{
+
+padding:18px;
+
+text-align:center;
+
+}
+
+tr:hover{
+
+background:rgba(255,255,255,.1);
+
+}
+
+/* =========================
+ Skills
+========================= */
+
+.skill{
+
+margin-bottom:30px;
+
+}
+
+.bar{
+
+height:15px;
+
+background:#444;
+
+border-radius:20px;
+
+overflow:hidden;
+
+}
+
+.progress{
+
+height:100%;
+
+background:linear-gradient(to right,cyan,#00ff99);
+
+border-radius:20px;
+
+animation:grow 2s ease;
+
+}
+
+.html{
+
+width:95%;
+
+}
+
+.css{
+
+width:90%;
+
+}
+
+.js{
+
+width:80%;
+
+}
+
+.python{
+
+width:88%;
+
+}
+
+@keyframes grow{
+
+from{
+
+width:0;
+
+}
+
+}
+
+/* =========================
+ Hobby Cards
+========================= */
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:25px;
+
+}
+
+.box{
+
+background:rgba(255,255,255,.08);
+
+padding:35px;
+
+border-radius:20px;
+
+text-align:center;
+
+transition:.4s;
+
+backdrop-filter:blur(15px);
+
+}
+
+.box:hover{
+
+transform:translateY(-12px);
+
+box-shadow:0 0 25px cyan;
+
+}
+
+.box i{
+
+font-size:45px;
+
+margin-bottom:20px;
+
+color:cyan;
+
+}
+
+/* =========================
+ Contact
+========================= */
+
+form{
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+input,textarea{
+
+padding:16px;
+
+border:none;
+
+border-radius:12px;
+
+font-size:16px;
+
+outline:none;
+
+}
+
+button{
+
+padding:16px;
+
+background:cyan;
+
+border:none;
+
+font-size:18px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+border-radius:12px;
+
+transition:.4s;
+
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 0 20px cyan;
+
+}
+
+/* =========================
+ Footer
+========================= */
+
+footer{
+
+padding:40px;
+
+text-align:center;
+
+background:rgba(0,0,0,.3);
+
+}
+
+.social{
+
+margin-bottom:20px;
+
+}
+
+.social a{
+
+color:white;
+
+font-size:28px;
+
+margin:15px;
+
+transition:.4s;
+
+}
+
+.social a:hover{
+
+color:cyan;
+
+}
+
+/* =========================
+ Responsive
+========================= */
+
+@media(max-width:900px){
+
+.hero-content{
+
+flex-direction:column-reverse;
+
+text-align:center;
+
+}
+
+.text h1{
+
+font-size:55px;
+
+}
+
+.image img{
+
+width:250px;
+
+height:250px;
+
+}
+
+nav{
+
+flex-direction:column;
+
+}
+
+nav ul{
+
+margin-top:20px;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+nav ul li{
+
+margin:10px;
+
+}
+
+}
+
+/* Scroll Animation */
+.hidden{
+    opacity:0;
+    transform:translateY(60px);
+    transition:all 1s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* Active Navigation Link */
+nav ul li a.active{
+    color:cyan;
+    border-bottom:2px solid cyan;
+    padding-bottom:5px;
+}
